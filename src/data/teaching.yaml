@@ -25,7 +25,7 @@ courses:
     role: Main instructor
     org: University of L'Aquila
 supervision:
-- { period: 2026 – now, name: Ava Faghihi, topic: The Co-Evolution of Digital Twins: Managing Semantic Drift within and across Digital Twins }
+- { period: 2026 – now, name: Ava Faghihi, topic: The Co-Evolution of Digital Twins - Managing Semantic Drift within and across Digital Twins }
 - { period: 2023 – now, name: Thi Dinh Tran, topic: Distilling Reference Architectures from Open Source Repositories }
 - { period: 2021 – 2026, name: Rickson Pereira, topic: Automated Generation and Configuration of Domain-Specific Recommender Systems }
 - { period: 2020 – 2025, name: Adiel Tuyishime, topic: Modeling Environment of REST APIs and Linked Open Data }
