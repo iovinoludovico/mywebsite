@@ -9,12 +9,18 @@ education:
   - { period: "2009", role: Master's Degree in Computer Science, org: University of L'Aquila, note: "110/110 cum laude" }
   - { period: "2007", role: Master in Web Technology, org: University of L'Aquila }
 awards:
+  - year: "2026"
+    title: Entrepreneurial Acceleration Award
+    venue: Entrepreniston
+    text: >-
+      The "Digital Restoration" project, conceived with Arianna Fedeli, Elena De Panfilis and
+      Speranza Falciano, received an Entrepreneurial Acceleration Award worth €60,000.
   - year: "2023"
     title: Ten-Year Most Influential Paper Award
     venue: SoSyM Journal
     text: >-
       "Managing the evolution of data-intensive Web applications by model-driven techniques"
-      received the ten-year most influential regular paper award.
+      received the ten-year most influential special issue paper award.
   - year: "2023"
     title: Journal-First selection
     venue: SoSyM Journal / MODELS 2023
