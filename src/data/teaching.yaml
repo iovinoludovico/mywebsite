@@ -1,4 +1,9 @@
 courses:
+  - period: "2024"
+    title: Continuous Evolution of Software and Artifacts
+    kind: Core course
+    role: Co-instructor
+    org: GSSI
   - period: 2022 – 2025
     title: Theory and Application of Model-Driven Engineering
     kind: Core course
@@ -27,6 +32,7 @@ courses:
 supervision:
 - { period: 2026 – now, name: Ava Faghihi, topic: The Co-Evolution of Digital Twins - Managing Semantic Drift within and across Digital Twins }
 - { period: 2023 – now, name: Thi Dinh Tran, topic: Distilling Reference Architectures from Open Source Repositories }
+- { period: 2023 – now, name: Davide Di Antonio, topic: "Expert System to support the sustainability between humans, animals, and the environment", note: Co-supervisor }
 - { period: 2021 – 2026, name: Rickson Pereira, topic: Automated Generation and Configuration of Domain-Specific Recommender Systems }
 - { period: 2020 – 2025, name: Adiel Tuyishime, topic: Modeling Environment of REST APIs and Linked Open Data }
 - { period: 2018 – 2023, name: Maria Teresa Rossi, topic: Supporting Smart Cities Quality Evaluation Exploiting Model-Driven Engineering, note: Completed March 2023 }

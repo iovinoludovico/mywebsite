@@ -1,4 +1,12 @@
 editorial:
+  - period: 2026 – now
+    role: Editorial Board Member
+    venue: IEEE Transactions on Software Engineering (TSE)
+    url: https://www.computer.org/csdl/journal/ts
+  - period: 2025 – now
+    role: Editorial Board Member
+    venue: Software and Systems Modeling (SoSyM)
+    url: https://www.sosym.org/
   - period: 2023 – now
     role: Editorial Board Member
     venue: Journal of Computer Languages (COLA)
@@ -36,6 +44,7 @@ reviewer:
   - Systems Engineering (Wiley)
   - Software and Systems Modeling (SoSyM)
   - ACM Transactions on the Web
+  - Information Systems Frontiers
   - Software Quality Journal
   - IEEE Software
   - Journal of Systems and Software (JSS)

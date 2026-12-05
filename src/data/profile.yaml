@@ -54,4 +54,5 @@ links:
 memberships:
   - { name: Gran Sasso Tech, url: "https://www.gransassotech.org/", logo: /images/logos/gransasso-tech.webp }
   - { name: CINI Smart Cities & Communities Lab, url: "https://www.consorzio-cini.it/index.php/it/laboratori-nazionali/smart-cities", logo: /images/logos/cini-smart-cities.png }
+  - { name: "CINI – Director of the GSSI Research Unit (2025–2028)", url: "https://www.consorzio-cini.it/", logo: /images/logos/cini-smart-cities.png }
   - { name: GSSI Knowledge & Technology Transfer, url: "https://www.gssi.it/gssi-society/ktt", logo: /images/logos/gssi.png }
