@@ -27,12 +27,20 @@ const notes = [
     </a>
   ))}
 </section>
-{notes.length > 0 && <p class="note small subtle">{notes.join(' · ')}.</p>}
+<div class="meta">
+  {notes.length > 0 && <p class="small subtle">{notes.join(' · ')}.</p>}
+  <!-- Local copy of the badge: the site loads nothing from third parties. -->
+  <a class="badge" href="https://scholarlyindex.com/scholar/SI-0e5b7e18450c39e9" target="_blank" rel="noopener">
+    <img src="/images/badges/scholarlyindex-2026.svg" width="263" height="28" alt="ScholarlyIndex 2026: Top 1%" />
+  </a>
+</div>
 
 <style>
   .metric { display: block; text-decoration: none; color: var(--ink); padding: 20px; }
   .metric:hover .label { color: var(--accent); }
   .value { display: block; font-size: 32px; font-weight: 800; line-height: 1.2; }
   .label { display: block; font-size: var(--fs-xs); color: var(--subtle); }
-  .note { margin: -12px 4px 0; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: -12px 4px 0; }
+  .badge { display: inline-flex; margin-left: auto; }
+  .badge img { display: block; max-width: 100%; height: auto; }
 </style>
